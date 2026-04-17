@@ -8,6 +8,8 @@ init_db()
 st.title("📄 Document Tracker")
 
 apps = rows_to_dataframe(get_all_applications())
+apps = apps[~apps["status"].isin(["Submited", "Rejected"])]
+apps
 if apps.empty:
     st.warning("Add an application first.")
     st.stop()
@@ -16,7 +18,7 @@ label_map = {row["id"]: f'{row["id"]} - {row["university"]} ({row["program"]})' 
 selected_id = st.selectbox("Choose application", list(label_map.keys()), format_func=lambda x: label_map[x])
 
 docs = rows_to_dataframe(get_documents_for_application(int(selected_id)))
-
+# docs
 st.subheader("Existing documents")
 if docs.empty:
     st.info("No document rows exist yet for this application.")

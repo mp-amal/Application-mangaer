@@ -20,6 +20,7 @@ if df.empty:
     st.warning("No applications available.")
     st.stop()
 
+# print(df)
 st.subheader("Current applications")
 st.dataframe(df, use_container_width=True)
 

@@ -1,14 +1,13 @@
 STATUSES = [
-    "Wishlist",
     "Preparing",
-    "Ready to Apply",
-    "Submitted",
+    "Submited",
+    "Declined",
     "Under Review",
+    "Rejected",
     "Interview",
     "Offer Received",
-    "Rejected",
     "Accepted",
-    "Declined",
+
 ]
 
 PRIORITIES = ["High", "Medium", "Low"]
@@ -23,5 +22,5 @@ DEFAULT_DOCUMENTS = [
     "English Test",
     "Recommendation Letters",
     "Passport",
-    "Writing Sample",
+    "Statement of Objective"
 ]

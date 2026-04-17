@@ -22,10 +22,31 @@ def classify_deadline(deadline_str):
     if delta < 0:
         return "Overdue"
     if delta <= 7:
-        return "Within 7 days"
+        return f"Within 7 days"
+    if delta <= 15:
+        return f"Within 15 days"
     if delta <= 30:
-        return "Within 30 days"
+        return f"Within 30 days"
     return "Later"
+
+def color_deadline_status(val):
+    if val == "Within 7 days":
+        return "background-color: #ffdddd; color: #b00020;"
+    elif val == "Within 15 days":
+        return "background-color: #fff4cc; color: #8a6d00;"
+    elif val == "Within 30 days":
+        return "background-color: #ddffdd; color: #0a6c2f;"
+    return ""
+
+def color_priority(val):
+    if val == "High":
+        # return "background-color: #ffd6d6; color: #a40000; font-weight: bold;"
+        return "color: #a40000; font-weight: bold;"
+    elif val == "Medium":
+        return "color: #8a5a00;"
+    elif val == "Low":
+        return "color: #1e7e34;"
+    return ""
 
 
 def export_dataframe(df, export_dir, stem):
