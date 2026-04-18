@@ -54,7 +54,7 @@ urgent = df[
 
 styled_urgent = urgent[
     # ["university", "program", "country", "portal_link","deadline", "deadline_status", "status", "priority"]
-    ["program", "portal_link","deadline", "deadline_status", "status", "priority"]
+    ["university","program", "portal_link","deadline", "deadline_status", "status", "priority"]
 ].style.map(color_priority, subset=["priority"]).map(color_deadline_status,subset=['deadline_status'])
 
 # styled_urgent = (
