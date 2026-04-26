@@ -30,15 +30,39 @@ if db_path.exists():
             mime="application/octet-stream",
         )
 
-st.markdown(
-    '<a href="https://aas.org/jobregister" target="_blank"></a>',
-    unsafe_allow_html=True
-)
-st.markdown("[aas job register](https://aas.org/jobregister)")
-st.markdown("[EAS Job Directory](https://eas.unige.ch/jobs.jsp)")
-st.markdown("[INSPIRE](https://inspirehep.net/jobs?sort=mostrecent&size=25&page=1&status=open&field_of_interest=astro-ph&rank=PHD)")
-st.markdown("[Hyperspace](https://hyperspace.uni-frankfurt.de/category/jobs/)")
-st.markdown("[EURAXESS](https://euraxess.ec.europa.eu/jobs/search?f%5B0%5D=job_research_field%3A34&f%5B1%5D=job_research_field%3A35&f%5B2%5D=job_research_field%3A37&f%5B3%5D=job_research_field%3A351&page=0)")
+# st.markdown(
+#     '<a href="https://aas.org/jobregister" target="_blank"></a>',
+#     unsafe_allow_html=True
+# )
+# st.markdown("[aas job register](https://aas.org/jobregister)")
+# st.markdown("[EAS Job Directory](https://eas.unige.ch/jobs.jsp)")
+# st.markdown("[INSPIRE](https://inspirehep.net/jobs?sort=mostrecent&size=25&page=1&status=open&field_of_interest=astro-ph&rank=PHD)")
+# st.markdown("[Hyperspace](https://hyperspace.uni-frankfurt.de/category/jobs/)")
+# st.markdown("[EURAXESS](https://euraxess.ec.europa.eu/jobs/search?f%5B0%5D=job_research_field%3A34&f%5B1%5D=job_research_field%3A35&f%5B2%5D=job_research_field%3A37&f%5B3%5D=job_research_field%3A351&page=0)")
+
+col1, col2 = st.columns(2)
+
+with col1:
+    st.markdown("[AAS Job Register](https://aas.org/jobregister)")
+    st.markdown("[EAS Job Directory](https://eas.unige.ch/jobs.jsp)")
+    st.markdown("[NRF South Africa Recruitment](https://ess.nrf.ac.za/Account/Recruitment)")
+    st.markdown("[IAC Employment](https://www.iac.es/en/about-us/employment)")
+    st.markdown("[NAOJ Careers](https://www.nao.ac.jp/en/careers/jobs.html)")
+    st.markdown("[ANU Scholarships](https://study.anu.edu.au/scholarships)")
+    st.markdown("[INAF Arcetri Jobs](https://www.arcetri.inaf.it/lavora-con-noi)")
+    st.markdown("[AURA Job Board](https://recruiting2.ultipro.com/SPA1004AURA/JobBoard/57b96f30-6a4b-42cc-8f73-d417a17b54e9/?q=&o=postedDateDesc)")
+
+with col2:
+    st.markdown("[SEA Jobs and Fellowships](https://www.sea-astronomia.es/empleos-becas)")
+    st.markdown("[ESO Recruitment](https://recruitment.eso.org/)")
+    st.markdown("[Las Campanas Observatory Jobs](https://www.lco.cl/category/jobs/)")
+    st.markdown("[Rubin Observatory Jobs](https://rubinobservatory.org/about/work-with-us/jobs)")
+    st.markdown("[RASJOBS Mailing List](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=RASJOBS)")
+    st.markdown("[INSPIRE Astro Jobs](https://inspirehep.net/jobs?sort=mostrecent&size=25&page=1&status=open&field_of_interest=astro-ph&rank=PHD)")
+    st.markdown("[Hyperspace Jobs](https://hyperspace.uni-frankfurt.de/category/jobs/)")
+    st.markdown("[EURAXESS Research Jobs](https://euraxess.ec.europa.eu/jobs/search?f%5B0%5D=job_research_field%3A34&f%5B1%5D=job_research_field%3A35&f%5B2%5D=job_research_field%3A37&f%5B3%5D=job_research_field%3A351&page=0)")
+
+
 # b1, b2 = st.columns(2)
 
 
