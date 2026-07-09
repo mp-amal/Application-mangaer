@@ -25,6 +25,7 @@ st.subheader("Current applications")
 st.dataframe(df, use_container_width=True)
 
 ids = df["id"].tolist()
+
 selected_id = st.selectbox("Choose application ID", ids)
 record = get_application(int(selected_id))
 
