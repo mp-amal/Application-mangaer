@@ -1,3 +1,15 @@
+import streamlit as st
+from auth import require_login
+
+current_user = require_login()
+
+st.title("Analysis")
+
+
+# Authentication ==============
+
+
+
 from pathlib import Path
 import streamlit as st
 

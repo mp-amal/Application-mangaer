@@ -1,4 +1,16 @@
 import streamlit as st
+from auth import require_login
+
+current_user = require_login()
+
+st.title("Analysis")
+
+
+# Authentication ==============
+
+
+
+import streamlit as st
 
 from database import get_all_applications, get_documents_for_application, init_db, upsert_document
 from models import DEFAULT_DOCUMENTS

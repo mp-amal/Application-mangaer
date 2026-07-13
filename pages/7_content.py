@@ -1,4 +1,16 @@
 import streamlit as st
+from auth import require_login
+
+current_user = require_login()
+
+st.title("Analysis")
+
+
+# Authentication ==============
+
+
+
+import streamlit as st
 import subprocess
 import os
 import base64
