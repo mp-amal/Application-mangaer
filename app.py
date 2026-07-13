@@ -1,3 +1,84 @@
+
+import streamlit as st
+
+st.set_page_config(
+    page_title="My Streamlit App",
+    page_icon="🔐",
+    layout="wide"
+)
+
+
+def require_login():
+    """Require Google login before displaying the application."""
+
+    # Show the login page when the user is not authenticated
+    if not st.user.is_logged_in:
+        st.title("Welcome")
+        st.info("Please log in with your Google account to access this app.")
+
+        st.button(
+            "Log in with Google",
+            on_click=st.login,
+            type="primary",
+            use_container_width=True
+        )
+
+        st.stop()
+
+    # Read the authenticated user's information
+    user_email = st.user.get("email", "").strip().lower()
+    user_name = st.user.get("name", "User")
+
+    # Read the allowed email addresses from Streamlit Secrets
+    allowed_emails = {
+        email.strip().lower()
+        for email in st.secrets["app"]["allowed_emails"]
+    }
+
+    # Reject authenticated Google users who are not authorized
+    if user_email not in allowed_emails:
+        st.error(
+            f"The Google account `{user_email}` is not authorized "
+            "to use this application."
+        )
+
+        st.button(
+            "Log out",
+            on_click=st.logout,
+            use_container_width=True
+        )
+
+        st.stop()
+
+    # Display login information in the sidebar
+    with st.sidebar:
+        st.success(f"Logged in as {user_name}")
+        st.caption(user_email)
+
+        st.button(
+            "Log out",
+            on_click=st.logout,
+            use_container_width=True
+        )
+
+    return {
+        "name": user_name,
+        "email": user_email
+    }
+
+
+current_user = require_login()
+
+# ---------------------------------------------------
+# Your existing application starts below this line
+# ---------------------------------------------------
+
+st.title("My Streamlit Application")
+st.write(f"Welcome, {current_user['name']}!")
+
+# Continue with your existing code here
+# ========================================== Log in setup ====================================================================
+
 from pathlib import Path
 import streamlit as st
 
