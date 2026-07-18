@@ -124,7 +124,7 @@ if db_path.exists():
 col1, col2 = st.columns(2)
 
 with col1:
-    st.markdown("[AAS Job Register](https://aas.org/jobregister)")
+    st.markdown("[AAS Job Register](https://aas.org/jobregister?f%5B0%5D=category%3A512)")
     st.markdown("[EAS Job Directory](https://eas.unige.ch/jobs.jsp)")
     st.markdown("[NRF South Africa Recruitment](https://ess.nrf.ac.za/Account/Recruitment)")
     st.markdown("[IAC Employment](https://www.iac.es/en/about-us/employment)")
