@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 exports/*.xlsx
 exports/*.csv
+.streamlit/secrets.toml

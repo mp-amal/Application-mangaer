@@ -3,7 +3,7 @@ from auth import require_login
 
 current_user = require_login()
 
-st.title("Analysis")
+# st.title("Analysis")
 
 #  ====================================== Authentication for page 
 

@@ -3,26 +3,10 @@ from auth import require_login
 
 current_user = require_login()
 
-st.title("Analysis")
+# st.title("Analysis")
 
 
 # Authentication ==============
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 import streamlit as st
 from datetime import datetime, time, datetime as dt
