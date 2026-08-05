@@ -2,7 +2,7 @@
 import streamlit as st
 
 st.set_page_config(
-    page_title="My Streamlit App",
+    page_title="Application Manager",
     page_icon="🔐",
     layout="wide"
 )
@@ -73,7 +73,7 @@ current_user = require_login()
 # Your existing application starts below this line
 # ---------------------------------------------------
 
-st.title("My Streamlit Application")
+# st.title("My Streamlit Application")
 st.write(f"Welcome, {current_user['name']}!")
 
 # Continue with your existing code here
