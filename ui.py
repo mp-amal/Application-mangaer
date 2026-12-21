@@ -8,6 +8,10 @@ from database import init_db, set_status
 from models import DONE_STATUSES, STATUSES, STATUS_COLORS
 from utils import days_until_deadline, parse_deadline
 
+from urllib.parse import urlencode
+
+GOOGLE_EMAIL = "amalmp.research@gmail.com"
+
 _CSS = """
 <style>
 .block-container {padding-top: 2.2rem; max-width: 1050px;}
@@ -107,8 +111,25 @@ def application_card(row, prefix: str = "card"):
             )
             link = row.get("portal_link")
             if link and str(link).startswith("http"):
-                st.link_button("Open portal", link, width="stretch")
-
+                #st.link_button("Open portal", link, width="stretch")
+                c1, c2 = st.columns(2)
+                with c1:
+                    st.link_button("Open portal", row["portal_link"])  # your existing code
+                with c2:
+                    create_documents_button(row)
 
 def is_active(status: str) -> bool:
     return status not in DONE_STATUSES
+    
+    
+    
+
+
+def create_documents_button(row):
+    with st.popover("📄 Create documents"):
+        for doc in ["SOP", "CV", "Research Proposal", "Cover Letter"]:
+            title = f"{row['university']} - {row['program']} - {doc}"
+            url = "https://docs.google.com/document/create?" + urlencode(
+                {"title": title, "authuser": GOOGLE_EMAIL}
+            )
+            st.link_button(f"New {doc}", url, width="stretch")
