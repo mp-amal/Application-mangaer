@@ -11,3 +11,4 @@ google-api-python-client
 google-auth
 sqlalchemy
 psycopg2-binary
+psycopg[binary]
