@@ -1,7 +1,8 @@
 import sqlite3
 from pathlib import Path
 
-DB_PATH = Path(__file__).resolve().parent / "phd_applications.db"
+#DB_PATH = Path(__file__).resolve().parent / "phd_applications.db"
+DB_PATH = "postgresql://neondb_owner:npg_G6TxdBU1KoyJ@ep-quiet-math-botkem9b-pooler.c-11.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require"
 
 
 def get_connection():
