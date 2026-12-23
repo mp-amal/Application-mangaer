@@ -106,9 +106,9 @@ with st.expander("✨ Autofill from application URL (optional)"):
     u1, u2 = st.columns([2, 1])
     extract_url = u1.text_input("PhD application / posting URL", placeholder="https://...")
     api_key = u2.text_input(
-        "AQ.Ab8RN6Js8kj9wYw46Z_0voHDM6rRAV0IOEkLF_ZlSu-WMenb5g",
+        "Gemini API Key",
         type="password",
-        value=os.getenv("AQ.Ab8RN6Js8kj9wYw46Z_0voHDM6rRAV0IOEkLF_ZlSu-WMenb5g", ""),
+        value=os.getenv("GEMINI_API_KEY", ""),
         help="Or set GEMINI_API_KEY in your environment.",
     )
     if st.button("Autofill details", type="secondary"):
